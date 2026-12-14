@@ -70,6 +70,41 @@ Research Areas: NLP, Setiment Analytics, Topic Modeling, Consumer Insights, Tour
 
 ## 📂 Featured Projects
 
+
+<table>
+<tr>
+
+<td width="55%">
+<img src="https://github.com/minhnguyen290304/Customer-Journey-Social-Listening-Analytics/blob/main/docs/images/executive-overview.jpg" width="100%">
+</td>
+
+<td width="45%">
+
+<h3>🚆 V-Platform Customer Intelligence: From Data Engineering to AI-powered Decision Intelligence</h3>
+
+<p>
+Developing an end-to-end Customer Intelligence platform that integrates Product Analytics, Social Listening, and AI-powered decision support. The solution combines PostgreSQL-based data engineering, Python crawlers, NLP and Aspect-Based Sentiment Analysis using Qwen2.5-7B-Instruct, and interactive Metabase dashboards to analyze customer behavior and experience. Additionally, the platform incorporates FastAPI and n8n for workflow orchestration, with a Gemini-powered AI Analyst and automated intelligence reporting under development.
+<br><br>
+
+<b>🔧 Tools Used</b><br>
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+<img src="https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white">
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white">
+<img src="https://img.shields.io/badge/Metabase-509EE3?style=flat-square&logo=metabase&logoColor=white">
+<img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white">
+<img src="https://img.shields.io/badge/Qwen2.5-7B-7C3AED?style=flat-square">
+<img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white">
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
+
+<br><br>
+🔗 <a href="https://github.com/minhnguyen290304/Customer-Journey-Social-Listening-Analytics">View Project</a>
+
+</td>
+
+</tr>
+</table>
+
 <table>
 <tr>
 
