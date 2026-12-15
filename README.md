@@ -14,7 +14,9 @@ Aspiring AI Practitioner, Data Analyst with a strong foundation in Python, SQL, 
 
 🥉 Consolidate Prize - 2026 ICPC Vietnam Southern Provincial Programming Contest
 
-🥉 Third Prize - Vietnam Student Informatics Olympiad 2025
+🥉 Third Prize - Vietnam Student Informatics Olympiad 2026 (Informatics Major Category)
+
+🥉 Third Prize - Vietnam Student Informatics Olympiad 2025 (Non-Informatics Major Category)
 
 🏅 Top 5 Finalist - Grab for the Future Hackathon 2026 ([Certificate](https://drive.google.com/file/d/1uh7_H1zP_BR0jtn1pstRBm4WpiCvNIsE/view?usp=sharing)) 
 
