@@ -80,7 +80,7 @@ Research Areas: NLP, Setiment Analytics, Topic Modeling, Consumer Insights, Tour
 
 <td width="45%">
 
-<h3>🚆 V-Platform Intelligence Platform: Integrating Product Analytics, Social Listening, and AI-driven Decision Support</h3>
+<h3>🚆 Train Booking Platform Intelligence Platform: Integrating Product Analytics, Social Listening, and AI-driven Decision Support</h3>
 
 <p>
 Developing an end-to-end Customer Intelligence platform that integrates Product Analytics, Social Listening, and AI-powered decision support. The solution combines PostgreSQL-based data engineering, Python crawlers, NLP and Aspect-Based Sentiment Analysis using Qwen2.5-7B-Instruct, and interactive Metabase dashboards to analyze customer behavior and experience. Additionally, the platform incorporates FastAPI and n8n for workflow orchestration, with a Gemini-powered AI Analyst and automated intelligence reporting under development.
