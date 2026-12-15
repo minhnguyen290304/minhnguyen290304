@@ -80,13 +80,13 @@ Research Areas: NLP, Setiment Analytics, Topic Modeling, Consumer Insights, Tour
 
 <td width="45%">
 
-<h3>🚆 Train Booking Platform Intelligence Platform: Integrating Product Analytics, Social Listening, and AI-driven Decision Support</h3>
+<h3>🚆 Train Booking Intelligence Platform: Integrating Product Analytics, Social Listening, and AI-driven Decision Support</h3>
 
 <p>
 Developing an end-to-end Customer Intelligence platform that integrates Product Analytics, Social Listening, and AI-powered decision support. The solution combines PostgreSQL-based data engineering, Python crawlers, NLP and Aspect-Based Sentiment Analysis using Qwen2.5-7B-Instruct, and interactive Metabase dashboards to analyze customer behavior and experience. Additionally, the platform incorporates FastAPI and n8n for workflow orchestration, with a Gemini-powered AI Analyst and automated intelligence reporting under development.
 <br><br>
 
-<b>🔧 Tools Used</b><br>
+<b>🔧 Tech Stack</b><br>
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
 <img src="https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white">
@@ -119,7 +119,7 @@ Developing an end-to-end Customer Intelligence platform that integrates Product 
 <p>
 Developed an end-to-end Customer Experience Intelligence solution that enables organizations to monitor operational performance and better understand customer feedback. The solution features interactive Power BI dashboards, NLP-based topic modeling for customer voice analysis, and an automated executive reporting workflow built with n8n and the OpenAI API.
   
-<b>🔧 Tools Used</b><br>
+<b>🔧 Tech Stack</b><br>
 
 <img src="https://img.shields.io/badge/MS_SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white">
 <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black">
@@ -151,7 +151,7 @@ Developed an end-to-end Customer Experience Intelligence solution that enables o
 Analyzed 41 million+ e-commerce events to uncover customer behavior, conversion opportunities, and product interaction patterns. Built interactive Power BI dashboards and a transition-based recommendation engine, then extended the solution with Power Automate for scheduled dataset refresh, KPI alert notifications, and automated PDF report distribution.
 </p>
 
-<b>🔧 Tools Used</b><br>
+<b>🔧 Tech Stack</b><br>
 
 <img src="https://img.shields.io/badge/MS_SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white">
 <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black">
@@ -181,7 +181,7 @@ Analyzed 41 million+ e-commerce events to uncover customer behavior, conversion 
 Analyzed multi-country chocolate sales data to identify revenue drivers, optimize price-pack strategies, evaluate promotion effectiveness, and uncover growth opportunities across brands, customer segments, and sales channels.
 </p>
 
-<b>🔧 Tools Used</b><br>
+<b>🔧 Tech Stack</b><br>
 
 <img src="https://img.shields.io/badge/MS_SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white">
 <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black">
@@ -209,7 +209,7 @@ Analyzed multi-country chocolate sales data to identify revenue drivers, optimiz
 <p>
 Built an end-to-end Credit Risk Analytics and Credit Scoring solution using bureau, previous loan, and repayment data to estimate Probability of Default (PD) with XGBoost. Developed risk segmentation frameworks and interactive dashboards for portfolio monitoring, customer profiling, and credit risk reporting.</p>
 
-<b>🔧 Tools Used</b><br>
+<b>🔧 Tech Stack</b><br>
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
 <img src="https://img.shields.io/badge/XGBoost-FF6F00?style=flat-square&logo=xgboost&logoColor=white">
